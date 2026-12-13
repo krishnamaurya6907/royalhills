@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <title>Photo Gallery — Hotel Royal Hills, Vasai</title>
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-utility">
+      <div class="container top-utility-inner">
+        <div class="top-utility-meta">
+          <span>Off NH48 Highway, Vasai &middot; City Resort with Village Ambience</span>
+          <span>Check-in: 11:00 AM &middot; Check-out: 10:00 AM</span>
+        </div>
+        <div class="top-utility-actions">
+          <a href="#" class="btn btn-call btn-sm" data-action="call-hotel">Call Hotel</a>
+          <a href="#" class="btn btn-whatsapp btn-sm" data-action="whatsapp-hotel">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.png" alt="Hotel Royal Hills" class="brand-logo-img" />
+        <div class="brand-text">
+          <span class="brand-sub">City resort with village ambience</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="https://hotels.eglobe-solutions.com/hotelroyalhillsvasaigha/booking/hotels/hotel-royal-hills-vasai-vasai-6gjeb?roomId=116544&checkIn=2026-12-13&nights=1&adults=2&child=0&ghaRef=TtF4XTakJ8ohuqUYWeG3" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Book Now</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Visual Tour</span>
+        <h1>Photo Gallery</h1>
+        <p>Filter by area and click any photo to open full-screen view with keyboard or button navigation.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="pill-tabs" id="gallery-filters" style="justify-content: center;">
+          <button type="button" class="pill-tab active" data-filter="all">All Photos</button>
+          <button type="button" class="pill-tab" data-filter="exterior">Exterior &amp; Palms</button>
+          <button type="button" class="pill-tab" data-filter="rooms">Rooms</button>
+          <button type="button" class="pill-tab" data-filter="events">Events Hall</button>
+        </div>
+
+        <div class="grid-3" id="gallery-grid">
+          <article class="card gallery-item" data-category="exterior" data-caption="Bright glass-atrium lobby at Hotel Royal Hills, Vasai">
+            <div class="photo-slot">
+              <img src="assets/images/lobby-atrium.jpg" alt="Glass-atrium lobby at Hotel Royal Hills, Vasai" />
+              <span class="photo-slot-badge">Exterior &amp; Palms</span>
+            </div>
+            <div class="card-body"><h3>Glass-Atrium Lobby</h3></div>
+          </article>
+
+          <article class="card gallery-item" data-category="exterior" data-caption="Hotel Royal Hills front exterior with palm trees">
+            <div class="photo-slot">
+              <img src="assets/images/exterior-front.png" alt="Hotel Royal Hills front exterior with palm trees" />
+              <span class="photo-slot-badge">Exterior &amp; Palms</span>
+            </div>
+            <div class="card-body"><h3>Hotel Front &amp; Palm Garden</h3></div>
+          </article>
+
+          <article class="card gallery-item" data-category="rooms" data-caption="Air-conditioned guest room interior">
+            <div class="photo-slot">
+              <img src="assets/images/room-interior.png" alt="Air-conditioned guest room interior" />
+              <span class="photo-slot-badge">Rooms</span>
+            </div>
+            <div class="card-body"><h3>AC Guest Room</h3></div>
+          </article>
+
+          <article class="card gallery-item" data-category="exterior" data-caption="Spacious parking courtyard and hotel building">
+            <div class="photo-slot">
+              <img src="assets/images/exterior-parking.png" alt="Hotel exterior and parking area" />
+              <span class="photo-slot-badge">Exterior &amp; Palms</span>
+            </div>
+            <div class="card-body"><h3>Parking &amp; Courtyard</h3></div>
+          </article>
+
+          <article class="card gallery-item" data-category="rooms" data-caption="Guest room with scenic hill window view">
+            <div class="photo-slot">
+              <img src="assets/images/room-view.png" alt="Guest room with scenic hill view" />
+              <span class="photo-slot-badge">Rooms</span>
+            </div>
+            <div class="card-body"><h3>Hill View Room</h3></div>
+          </article>
+
+          <article class="card gallery-item" data-category="events" data-caption="Conference and event hall in U-Shape seating">
+            <div class="photo-slot">
+              <img src="assets/images/event-hall.png" alt="Conference and event hall" />
+              <span class="photo-slot-badge">Events Hall</span>
+            </div>
+            <div class="card-body"><h3>Conference Hall (U-Shape)</h3></div>
+          </article>
+
+          <article class="card gallery-item" data-category="exterior" data-caption="Lush green plants and lotus bowl at the hotel entrance">
+            <div class="photo-slot">
+              <img src="assets/images/entrance-plants.jpg" alt="Hotel entrance with potted plants and lotus bowl" />
+              <span class="photo-slot-badge">Exterior &amp; Palms</span>
+            </div>
+            <div class="card-body"><h3>Garden Entrance Porch</h3></div>
+          </article>
+
+          <article class="card gallery-item" data-category="exterior" data-caption="Hotel building with glass balconies and restaurant wing">
+            <div class="photo-slot">
+              <img src="assets/images/building-balconies.jpg" alt="Hotel Royal Hills building balconies" />
+              <span class="photo-slot-badge">Exterior &amp; Palms</span>
+            </div>
+            <div class="card-body"><h3>Room Balconies &amp; Dining Wing</h3></div>
+          </article>
+
+          <article class="card gallery-item" data-category="events" data-caption="Conference hall in classroom and theatre seating">
+            <div class="photo-slot">
+              <img src="assets/images/conference-classroom.jpg" alt="Conference hall classroom seating" />
+              <span class="photo-slot-badge">Events Hall</span>
+            </div>
+            <div class="card-body"><h3>Conference Hall (Classroom)</h3></div>
+          </article>
+
+          <article class="card gallery-item" data-category="events" data-caption="Banquet hall decorated for weddings and party celebrations">
+            <div class="photo-slot">
+              <img src="assets/images/banquet-stage.jpg" alt="Banquet hall stage decoration" />
+              <span class="photo-slot-badge">Events Hall</span>
+            </div>
+            <div class="card-body"><h3>Banquet Hall Stage</h3></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-Screen Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full screen photo viewer">
+    <div class="lightbox-card">
+      <div class="lightbox-media">
+        <img id="lb-img" src="" alt="" />
+      </div>
+      <div class="lightbox-bar">
+        <div>
+          <strong id="lb-caption"></strong>
+          <div style="font-size: 0.82rem; color: var(--ink-muted);" id="lb-counter"></div>
+        </div>
+        <div style="display: flex; gap: 0.5rem;">
+          <button type="button" class="btn btn-outline btn-sm" id="lb-prev">&#8592; Prev</button>
+          <button type="button" class="btn btn-outline btn-sm" id="lb-next">Next &#8594;</button>
+          <button type="button" class="btn btn-primary btn-sm" id="lb-close">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Hotel Royal Hills, Vasai</h3>
+          <p>A relaxed, rural hotel off the NH48 highway, fronted by palm trees.</p>
+          <p style="font-size: 0.88rem;"><strong>Address:</strong> <span data-hotel-address>Mumbai - Ahmedabad Highway, Near Indian Oil Petrol Pump, Chinchoti Naka, Kolhi, Vasai, Maharashtra, India</span></p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Booking &amp; Help</h4>
+          <ul class="footer-links">
+            <li><a href="https://hotels.eglobe-solutions.com/hotelroyalhillsvasaigha/booking/hotels/hotel-royal-hills-vasai-vasai-6gjeb?roomId=116544&checkIn=2026-12-13&nights=1&adults=2&child=0&ghaRef=TtF4XTakJ8ohuqUYWeG3" target="_blank" rel="noopener">Book Now</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Direct Contact</h4>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+            <a href="#" class="btn btn-call btn-sm" data-action="call-hotel">Call</a>
+            <a href="#" class="btn btn-whatsapp btn-sm" data-action="whatsapp-hotel">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> Hotel Royal Hills, Vasai.</span>
+        <span>Check-in 11:00 AM &middot; Check-out 10:00 AM</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const items = Array.from(document.querySelectorAll(".gallery-item"));
+    let visibleItems = [...items];
+    let currentIndex = 0;
+
+    document.getElementById("gallery-filters").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-filter]");
+      if (!btn) return;
+      const filter = btn.dataset.filter;
+      document.querySelectorAll("#gallery-filters .pill-tab").forEach((t) => t.classList.remove("active"));
+      btn.classList.add("active");
+
+      visibleItems = [];
+      items.forEach((item) => {
+        const match = filter === "all" || item.dataset.category === filter;
+        item.style.display = match ? "" : "none";
+        if (match) visibleItems.push(item);
+      });
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lb-img");
+    const lbCaption = document.getElementById("lb-caption");
+    const lbCounter = document.getElementById("lb-counter");
+
+    function showLightbox(idx) {
+      if (!visibleItems.length) return;
+      currentIndex = (idx + visibleItems.length) % visibleItems.length;
+      const card = visibleItems[currentIndex];
+      const img = card.querySelector("img");
+      lbImg.src = img.currentSrc || img.src;
+      lbImg.alt = img.alt;
+      lbCaption.textContent = card.dataset.caption || img.alt;
+      lbCounter.textContent = `Photo ${currentIndex + 1} of ${visibleItems.length}`;
+      lightbox.classList.add("open");
+    }
+
+    items.forEach((item) => {
+      item.addEventListener("click", () => {
+        const idx = visibleItems.indexOf(item);
+        showLightbox(idx >= 0 ? idx : 0);
+      });
+    });
+
+    document.getElementById("lb-prev").addEventListener("click", () => showLightbox(currentIndex - 1));
+    document.getElementById("lb-next").addEventListener("click", () => showLightbox(currentIndex + 1));
+    document.getElementById("lb-close").addEventListener("click", () => lightbox.classList.remove("open"));
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox) lightbox.classList.remove("open"); });
+    document.addEventListener("keydown", (e) => {
+      if (!lightbox.classList.contains("open")) return;
+      if (e.key === "Escape") lightbox.classList.remove("open");
+      if (e.key === "ArrowLeft") showLightbox(currentIndex - 1);
+      if (e.key === "ArrowRight") showLightbox(currentIndex + 1);
+    });
+  </script>
+</body>
+</html>
