@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <title>Events &amp; Hall Seating Styles — Hotel Royal Hills, Vasai</title>
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-utility">
+      <div class="container top-utility-inner">
+        <div class="top-utility-meta">
+          <span>Off NH48 Highway, Vasai &middot; City Resort with Village Ambience</span>
+          <span>Check-in: 11:00 AM &middot; Check-out: 10:00 AM</span>
+        </div>
+        <div class="top-utility-actions">
+          <a href="#" class="btn btn-call btn-sm" data-action="call-hotel">Call Hotel</a>
+          <a href="#" class="btn btn-whatsapp btn-sm" data-action="whatsapp-hotel">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.png" alt="Hotel Royal Hills" class="brand-logo-img" />
+        <div class="brand-text">
+          <span class="brand-sub">City resort with village ambience</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="https://hotels.eglobe-solutions.com/hotelroyalhillsvasaigha/booking/hotels/hotel-royal-hills-vasai-vasai-6gjeb?roomId=116544&checkIn=2026-12-13&nights=1&adults=2&child=0&ghaRef=TtF4XTakJ8ohuqUYWeG3" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Book Now</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">2 Banquet Halls &middot; 3 Conference Halls</span>
+        <h1>Banquet, Conference &amp; Party Catering</h1>
+        <p>2 Banquet Halls (Capacity: 100 – 150 guests) and 3 Conference Halls off NH48 — with Family Restaurant &amp; Bar, multi-cuisine party orders, and 39 Luxury Deluxe Rooms.</p>
+      </div>
+    </section>
+
+    <!-- Hall Photo Showcase -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-3" style="margin-bottom: 3rem;">
+          <article class="card">
+            <div class="photo-slot">
+              <img src="assets/images/banquet-stage.jpg" alt="Decorated Banquet Hall stage at Hotel Royal Hills, Vasai" />
+              <span class="photo-slot-badge">2 Banquet Halls &middot; 100–150 Guests</span>
+            </div>
+            <div class="card-body">
+              <h3>Banquet Halls</h3>
+              <p>Ideal for weddings, engagements, receptions, and family celebrations (100–150 guest capacity). We take all party bookings.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="photo-slot">
+              <img src="assets/images/conference-classroom.jpg" alt="Conference hall classroom seating at Hotel Royal Hills, Vasai" />
+              <span class="photo-slot-badge">3 Conference Halls</span>
+            </div>
+            <div class="card-body">
+              <h3>Conference Halls</h3>
+              <p>Air-conditioned halls for corporate offsites, training workshops, and presentations in classroom or theatre layout.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="photo-slot">
+              <img src="assets/images/event-hall.png" alt="U-shape conference hall at Hotel Royal Hills, Vasai" />
+              <span class="photo-slot-badge">Multi-Cuisine Party Orders</span>
+            </div>
+            <div class="card-body">
+              <h3>Family Restaurant &amp; Bar</h3>
+              <p><strong>Speciality:</strong> South Indian, Punjabi, Chinese, Tandoori &amp; Seafoods. All party orders undertaken.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-head">
+          <span class="eyebrow">Interactive Layout Planner</span>
+          <h2>Explore Hall Seating Styles</h2>
+          <p>Select a seating arrangement below to preview how the space can be set up for your event.</p>
+        </div>
+
+        <div class="pill-tabs" style="justify-content: center;" id="seating-tabs">
+          <button type="button" class="pill-tab active" data-style="ushape">U-Shape Meeting</button>
+          <button type="button" class="pill-tab" data-style="theatre">Theatre Style</button>
+          <button type="button" class="pill-tab" data-style="cluster">Cluster / Banquet</button>
+          <button type="button" class="pill-tab" data-style="courtyard">Palm Courtyard</button>
+        </div>
+
+        <div class="card">
+          <div class="grid-2" style="gap: 0;">
+            <div style="background: var(--bg-soft); padding: 2rem; display: grid; place-items: center; border-right: 1px solid var(--border-subtle);" id="seating-diagram">
+              <!-- SVG diagram injected by JS -->
+            </div>
+            <div class="card-body" style="padding: 2rem; display: flex; flex-direction: column; justify-content: center;">
+              <span class="eyebrow" id="seat-tag">Workshops &amp; Offsites</span>
+              <h3 id="seat-title">U-Shape Meeting</h3>
+              <p id="seat-desc">Open U-shaped table arrangement encouraging group discussion, team offsites, and interactive sessions.</p>
+              <p style="font-size: 0.9rem;"><strong>Catering:</strong> Freshly prepared options from our in-house kitchen &amp; restaurant. Exact guest capacity is tailored to your event.</p>
+              <div style="margin-top: 0.75rem;">
+                <a href="#event-enquiry" class="btn btn-primary btn-sm" id="seat-select-btn">Enquire for This Style</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Event Enquiry Form -->
+    <section class="section section-soft" id="event-enquiry">
+      <div class="container" style="max-width: 820px;">
+        <div class="section-head">
+          <span class="eyebrow">Event Enquiry</span>
+          <h2>Tell Us About Your Gathering</h2>
+          <p>Share your preferred date, guest count, and seating style. Our team will get back to you with availability and custom arrangements.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-body" style="padding: 2rem;">
+            <form id="event-enquiry-form" class="grid-2" style="gap: 1.1rem;">
+              <div class="field">
+                <label for="ev-name">Full Name *</label>
+                <input type="text" id="ev-name" required placeholder="Your full name" />
+              </div>
+              <div class="field">
+                <label for="ev-mobile">Mobile Number *</label>
+                <input type="tel" id="ev-mobile" required placeholder="e.g. +91 98XXXXXXXX" />
+              </div>
+              <div class="field">
+                <label for="ev-email">Email Address</label>
+                <input type="email" id="ev-email" placeholder="you@example.com" />
+              </div>
+              <div class="field">
+                <label for="ev-date">Preferred Event Date *</label>
+                <input type="date" id="ev-date" required />
+              </div>
+              <div class="field">
+                <label for="ev-type">Event Type *</label>
+                <select id="ev-type" required>
+                  <option value="Corporate Retreat">Corporate Retreat / Offsite</option>
+                  <option value="Family Celebration">Family Celebration / Birthday</option>
+                  <option value="Wedding / Engagement">Wedding / Engagement Function</option>
+                  <option value="Other">Other Event</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="ev-seating">Preferred Seating Style</label>
+                <select id="ev-seating">
+                  <option value="U-Shape Meeting">U-Shape Meeting</option>
+                  <option value="Theatre Style">Theatre Style</option>
+                  <option value="Cluster / Banquet">Cluster / Banquet</option>
+                  <option value="Palm Courtyard">Palm Courtyard</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="ev-guests">Estimated Guests *</label>
+                <input type="number" id="ev-guests" min="5" required placeholder="e.g. 30" />
+              </div>
+              <div class="field">
+                <label for="ev-rooms">Need Guest Rooms?</label>
+                <select id="ev-rooms">
+                  <option value="No">No rooms needed</option>
+                  <option value="Yes - a few rooms">Yes, a few rooms</option>
+                  <option value="Yes - group block">Yes, group room block</option>
+                </select>
+              </div>
+              <div class="field" style="grid-column: 1 / -1;">
+                <label for="ev-notes">Additional Notes / Catering Preferences</label>
+                <textarea id="ev-notes" rows="3" placeholder="Tell us about timings, meal preferences, or special setup needs..."></textarea>
+              </div>
+              <div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center;">
+                <button type="submit" class="btn btn-primary" id="ev-submit-btn">Send Event Enquiry</button>
+                <a href="#" class="btn btn-whatsapp" data-action="whatsapp-hotel">Or WhatsApp Hotel</a>
+              </div>
+            </form>
+
+            <div id="ev-result" class="notice notice-sage" style="display: none; margin-top: 1.25rem;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Hotel Royal Hills, Vasai</h3>
+          <p>A relaxed, rural hotel off the NH48 highway, fronted by palm trees.</p>
+          <p style="font-size: 0.88rem;"><strong>Address:</strong> <span data-hotel-address>Mumbai - Ahmedabad Highway, Near Indian Oil Petrol Pump, Chinchoti Naka, Kolhi, Vasai, Maharashtra, India</span></p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Booking &amp; Help</h4>
+          <ul class="footer-links">
+            <li><a href="https://hotels.eglobe-solutions.com/hotelroyalhillsvasaigha/booking/hotels/hotel-royal-hills-vasai-vasai-6gjeb?roomId=116544&checkIn=2026-12-13&nights=1&adults=2&child=0&ghaRef=TtF4XTakJ8ohuqUYWeG3" target="_blank" rel="noopener">Book Now</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Direct Contact</h4>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+            <a href="#" class="btn btn-call btn-sm" data-action="call-hotel">Call</a>
+            <a href="#" class="btn btn-whatsapp btn-sm" data-action="whatsapp-hotel">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> Hotel Royal Hills, Vasai.</span>
+        <span>Check-in 11:00 AM &middot; Check-out 10:00 AM</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const seatingData = {
+      ushape: {
+        tag: "Workshops & Offsites",
+        title: "U-Shape Meeting",
+        desc: "Open U-shaped table arrangement encouraging group discussion, team offsites, and interactive sessions.",
+        svg: `<svg viewBox="0 0 360 240" width="100%" style="max-width:360px">
+          <rect x="75" y="45" width="28" height="145" rx="6" fill="#ffffff" stroke="#2f7d94" stroke-width="2"/>
+          <rect x="257" y="45" width="28" height="145" rx="6" fill="#ffffff" stroke="#2f7d94" stroke-width="2"/>
+          <rect x="75" y="162" width="210" height="28" rx="6" fill="#ffffff" stroke="#2f7d94" stroke-width="2"/>
+          <text x="180" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#2f7d94">OPEN DISCUSSION</text>
+        </svg>`
+      },
+      theatre: {
+        tag: "Presentations & Ceremonies",
+        title: "Theatre Style",
+        desc: "Rows of chairs facing the stage or focal point — ideal for talks, family ceremonies, and community gatherings.",
+        svg: `<svg viewBox="0 0 360 240" width="100%" style="max-width:360px">
+          <rect x="90" y="16" width="180" height="28" rx="8" fill="#e4f0e8" stroke="#3f7358" stroke-width="2"/>
+          <text x="180" y="34" text-anchor="middle" font-size="12" font-weight="700" fill="#2f3a36">STAGE / SCREEN</text>
+          ${[72, 108, 144, 180].map(y => [56, 94, 132, 198, 236, 274].map(x => `<rect x="${x}" y="${y}" width="26" height="18" rx="4" fill="#ffffff" stroke="#b88b3a" stroke-width="1.5"/>`).join("")).join("")}
+        </svg>`
+      },
+      cluster: {
+        tag: "Dining & Celebrations",
+        title: "Cluster / Banquet",
+        desc: "Round dining clusters designed for conversation, family meals, and celebration feasts served from our kitchen.",
+        svg: `<svg viewBox="0 0 360 240" width="100%" style="max-width:360px">
+          <rect x="110" y="16" width="140" height="24" rx="8" fill="#f9f1e1" stroke="#b88b3a" stroke-width="2"/>
+          <text x="180" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#7c5819">HEAD TABLE</text>
+          ${[[95,95],[265,95],[95,175],[265,175],[180,135]].map(([cx,cy]) => `
+            <circle cx="${cx}" cy="${cy}" r="22" fill="#ffffff" stroke="#3f7358" stroke-width="2"/>
+            <circle cx="${cx-28}" cy="${cy}" r="5" fill="#e4f0e8" stroke="#3f7358"/>
+            <circle cx="${cx+28}" cy="${cy}" r="5" fill="#e4f0e8" stroke="#3f7358"/>
+            <circle cx="${cx}" cy="${cy-28}" r="5" fill="#e4f0e8" stroke="#3f7358"/>
+            <circle cx="${cx}" cy="${cy+28}" r="5" fill="#e4f0e8" stroke="#3f7358"/>
+          `).join("")}
+        </svg>`
+      },
+      courtyard: {
+        tag: "Open-Air & Palm Frontage",
+        title: "Palm Courtyard",
+        desc: "Relaxed open-air setup amidst palm trees, suitable for evening get-togethers and informal outdoor receptions.",
+        svg: `<svg viewBox="0 0 360 240" width="100%" style="max-width:360px">
+          <rect x="30" y="25" width="300" height="190" rx="18" fill="#edf4ef" stroke="#3f7358" stroke-width="2" stroke-dasharray="6 4"/>
+          <circle cx="70" cy="60" r="18" fill="#d7efe0" stroke="#3f7358"/>
+          <circle cx="290" cy="60" r="18" fill="#d7efe0" stroke="#3f7358"/>
+          <circle cx="70" cy="180" r="18" fill="#d7efe0" stroke="#3f7358"/>
+          <circle cx="290" cy="180" r="18" fill="#d7efe0" stroke="#3f7358"/>
+          <rect x="120" y="92" width="120" height="56" rx="12" fill="#ffffff" stroke="#b88b3a" stroke-width="2"/>
+          <text x="180" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#2f3a36">PALM COURTYARD</text>
+        </svg>`
+      }
+    };
+
+    function renderSeating(key) {
+      const s = seatingData[key];
+      if (!s) return;
+      document.getElementById("seating-diagram").innerHTML = s.svg;
+      document.getElementById("seat-tag").textContent = s.tag;
+      document.getElementById("seat-title").textContent = s.title;
+      document.getElementById("seat-desc").textContent = s.desc;
+      document.getElementById("ev-seating").value = s.title;
+    }
+
+    renderSeating("ushape");
+
+    document.getElementById("seating-tabs").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-style]");
+      if (!btn) return;
+      document.querySelectorAll("#seating-tabs .pill-tab").forEach((t) => t.classList.remove("active"));
+      btn.classList.add("active");
+      renderSeating(btn.dataset.style);
+    });
+
+    document.getElementById("event-enquiry-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const resultBox = document.getElementById("ev-result");
+      const refId = "EV-" + Date.now().toString().slice(-6);
+      const name = document.getElementById("ev-name").value.trim();
+      const eventDate = document.getElementById("ev-date").value;
+      resultBox.style.display = "block";
+      resultBox.innerHTML = `<strong>Enquiry Noted (${refId})</strong><br/>Thank you, ${name}. Please call or WhatsApp our front desk to finalize your ${eventDate} event.`;
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
